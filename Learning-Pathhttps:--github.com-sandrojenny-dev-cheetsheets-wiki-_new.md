@@ -1,4 +1,4 @@
-# Learning Path
+# Overview
 1. Basics
 2. Bash / Shell
 3. Install Pimcore
